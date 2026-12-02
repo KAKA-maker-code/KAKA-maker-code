@@ -42,5 +42,5 @@ Todo Feedback será bien recibido.
 - [x] Redactar los 5 apartados obligatorios
 - [ ] Añadir enlaces a próximos proyectos
 
-## 🖼️ Desarrollo WEB
+## 🌐 Desarrollo WEB
 ![Banner de desarrollo web](https://github.com/KAKA-maker-code/KAKA-maker-code/blob/main/Banner_kaka.png)
