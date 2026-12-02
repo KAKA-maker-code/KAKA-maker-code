@@ -36,3 +36,11 @@ Todo Feedback será bien recibido.
 ## 🔗 Recursos de aprendizaje
 
 - [Documentación de GitHub](https://docs.github.com/es)
+
+- ## ✅ Lista de tareas (ejemplo opcional)
+- [x] Crear repositorio de perfil en GitHub
+- [x] Redactar los 5 apartados obligatorios
+- [ ] Añadir enlaces a próximos proyectos
+
+## 🖼️ Imagen con texto alternativo (ejemplo opcional)
+![Banner de desarrollo web](https://via.placeholder.com/800x150)
