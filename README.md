@@ -20,6 +20,7 @@ Todo Feedback será bien recibido.
 - Control de versiones con **Git**.
 - Gestión de repositorios en **GitHub**.
 - *Implantación de aplicaciones web*.
+- Uso de la herramienta Postman
 
 ---
 
