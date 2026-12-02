@@ -43,4 +43,4 @@ Todo Feedback será bien recibido.
 - [ ] Añadir enlaces a próximos proyectos
 
 ## 🖼️ Imagen con texto alternativo (ejemplo opcional)
-![Banner de desarrollo web](https://via.placeholder.com/800x150)
+![Banner de desarrollo web](https://github.com/KAKA-maker-code/KAKA-maker-code/blob/main/Banner_kaka.png)
