@@ -15,7 +15,7 @@ Todo Feedback será bien recibido.
 
 ---
 
-## 📚 Actualmente estoy aprendiendo
+## 🚀 Actualmente estoy aprendiendo
 
 - Control de versiones con **Git**.
 - Gestión de repositorios en **GitHub**.
@@ -37,7 +37,7 @@ Todo Feedback será bien recibido.
 
 - [Documentación de GitHub](https://docs.github.com/es)
 
-- ## ✅ Lista de tareas (ejemplo opcional)
+- ## ✅ Lista de tareas 
 - [x] Crear repositorio de perfil en GitHub
 - [x] Redactar los 5 apartados obligatorios
 - [ ] Añadir enlaces a próximos proyectos
